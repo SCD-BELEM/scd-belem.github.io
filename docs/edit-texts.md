@@ -17,4 +17,4 @@
 - The ticket and call texts change by themselves with the dates in `site.yaml`. The daily deploy keeps them current.
 - When you change a file in `src/content/pages`, update its `updated` date.
 - A question with `onHome: true` also appears on the home page.
-- When another group creates its Meetup page for the event, add `meetup` to that organizer in `site.yaml`.
+- Each organizer in `site.yaml` has a `logo`, the name of a square WebP file in `src/assets/organizers/`, up to 1600 px and without metadata.

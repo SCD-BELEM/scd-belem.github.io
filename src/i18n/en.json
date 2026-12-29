@@ -18,7 +18,7 @@
     "metaDescription": "A full day of cloud computing talks at Faci Wyden in Belém, Brazil, organized by the AWS Student Builder Groups of UEPA, IFPA, UFPA and UNAMA.",
     "definition": "AWS Student Community Day Belém is a day of cloud computing talks organized by the AWS Student Builder Groups of UEPA, IFPA, UFPA and UNAMA, with support from Amazon Web Services.",
     "title": "A full day of cloud in Belém",
-    "lead": "Technical talks, a keynote and a career panel, organized by the AWS Student Builder Groups of UEPA, IFPA, UFPA and UNAMA. Open to students from any school and to professionals.",
+    "lead": "Technical talks, two keynotes, a workshop and a career panel, organized by the AWS Student Builder Groups of UEPA, IFPA, UFPA and UNAMA. Open to students from any school and to professionals.",
     "buy": "Get a ticket",
     "speakCta": "Submit a talk",
     "logoAlt": "Grid of 25 colored squares, the mark of AWS Student Builder Groups",
@@ -39,15 +39,23 @@
     "day": [
       {
         "title": "Technical talks",
-        "text": "A single track of 40-minute talks with 10 minutes for questions, with demos and real cases."
+        "text": "In the auditorium and 2 rooms, with 40 minutes of talk and 10 for questions, demos and real cases."
       },
       {
-        "title": "Keynote and panel",
-        "text": "An opening keynote and a panel about careers and community."
+        "title": "Two keynotes and a panel",
+        "text": "One keynote in the morning, another in the afternoon and a panel about careers and community."
+      },
+      {
+        "title": "Workshop",
+        "text": "A hands-on session in the lab."
       },
       {
         "title": "Accessibility",
-        "text": "We are arranging Libras interpreters and captions. Need something? Write to the organizers."
+        "text": "Libras (Brazilian Sign Language) interpreters all day. We are also arranging captions. Need something else? Write to the organizers."
+      },
+      {
+        "title": "Coffee break and certificate",
+        "text": "The day includes a coffee break and a certificate of attendance."
       },
       {
         "title": "Community",
@@ -72,7 +80,7 @@
     "metaTitle": "Schedule of AWS Student Community Day Belém",
     "metaDescription": "Times, talks and speakers of AWS Student Community Day Belém, on February 13, 2027, at Faci Wyden in Belém, Brazil.",
     "title": "Schedule",
-    "intro": "A single track in the auditorium, from {start} to {end}.",
+    "intro": "Auditorium, 2 rooms and a lab, from {start} to {end}.",
     "pending": "The schedule comes out by {date}, when the review of the call for talks ends.",
     "pendingCall": "See the call for talks",
     "time": "{start} to {end}",
@@ -80,6 +88,7 @@
       "checkin": "Check-in",
       "keynote": "Keynote",
       "talk": "Talk",
+      "workshop": "Workshop",
       "panel": "Panel",
       "break": "Break",
       "closing": "Closing"

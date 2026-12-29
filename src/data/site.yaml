@@ -35,13 +35,20 @@ call:
 organizers:
   - shortName: UEPA
     name: Universidade do Estado do Pará
+    logo: uepa.webp
     meetup: https://www.meetup.com/aws-sbg-state-university-of-para-ananindeua-campus-xxii/
   - shortName: IFPA
     name: Instituto Federal do Pará
+    logo: ifpa.webp
+    meetup: https://www.meetup.com/aws-sbg-at-ifpa-federal-institute-of-para-belem-campus/
   - shortName: UFPA
     name: Universidade Federal do Pará
+    logo: ufpa.webp
+    meetup: https://www.meetup.com/aws-sbg-at-federal-university-of-para-guama-campus/
   - shortName: UNAMA
     name: Universidade da Amazônia
+    logo: unama.webp
+    meetup: https://www.meetup.com/aws-sbg-at-university-of-amazonia/
 
 # Chave pública que prova ao IndexNow que o endereço é nosso. Gere outra com: openssl rand -hex 16
 indexNowKey: f25c5825324cedd3ec03f5cdb350fec8

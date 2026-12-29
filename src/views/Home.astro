@@ -3,6 +3,8 @@ import {
   Award,
   CalendarDays,
   Clock,
+  Coffee,
+  FlaskConical,
   HandHeart,
   Mic,
   Presentation,
@@ -64,7 +66,15 @@ const facts = [
   { value: formatNumber(capacity, locale), label: t.facts.capacity, icon: Users },
   { value: formatNumber(site.organizers.length, locale), label: t.facts.organizers, icon: Award },
 ];
-const dayIcons = [Presentation, Mic, HandHeart, UsersRound];
+const dayIcons = [Presentation, Mic, FlaskConical, HandHeart, Coffee, UsersRound];
+const logos = import.meta.glob<{ default: ImageMetadata }>('../assets/organizers/*', {
+  eager: true,
+});
+const organizers = site.organizers.map((organizer) => {
+  const logo = logos[`../assets/organizers/${organizer.logo}`]?.default;
+  if (!logo) throw new Error(`Missing src/assets/organizers/${organizer.logo}`);
+  return { ...organizer, logo };
+});
 const graph = [
   eventSchema(origin, t.metaDescription, new URL(ogImagePath(ROUTES.home[locale]), origin).href),
 ];
@@ -127,7 +137,7 @@ const graph = [
   <section class="border-b border-line">
     <div class="frame">
       <h2 class="pad text-title pt-16 pb-8">{t.dayTitle}</h2>
-      <ul class="grid sm:grid-cols-2 lg:grid-cols-4">
+      <ul class="grid sm:grid-cols-2 lg:grid-cols-3">
         {
           t.day.map(({ title, text }, index) => {
             const Icon = dayIcons[index] ?? Presentation;
@@ -152,9 +162,16 @@ const graph = [
       </div>
       <ul class="grid grid-cols-2 lg:grid-cols-4">
         {
-          site.organizers.map(({ shortName, name, meetup }) => (
+          organizers.map(({ shortName, name, logo, meetup }) => (
             <li class="-mt-px -ml-px flex flex-col border border-line">
-              <Mosaic seed={shortName} columns={4} rows={2} density={0.5} class="w-full" />
+              <img
+                src={logo.src}
+                alt=""
+                width={logo.width}
+                height={logo.height}
+                loading="lazy"
+                class="aspect-square w-full object-contain"
+              />
               <div class="flex grow flex-col items-start p-5">
                 <p class="text-heading font-mono">AWS SBG {shortName}</p>
                 <p class="mt-1 text-[0.9375rem] text-soft">{name}</p>

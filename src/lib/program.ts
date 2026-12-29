@@ -6,7 +6,15 @@ import sponsorsRaw from '../data/sponsors.yaml?raw';
 const time = z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/);
 const localized = z.strictObject({ pt: z.string().min(1), en: z.string().min(1) });
 
-export const SESSION_KINDS = ['checkin', 'keynote', 'talk', 'panel', 'break', 'closing'] as const;
+export const SESSION_KINDS = [
+  'checkin',
+  'keynote',
+  'talk',
+  'workshop',
+  'panel',
+  'break',
+  'closing',
+] as const;
 export type SessionKind = (typeof SESSION_KINDS)[number];
 
 const scheduleSchema = z.strictObject({
@@ -16,6 +24,7 @@ const scheduleSchema = z.strictObject({
       end: time,
       kind: z.enum(SESSION_KINDS),
       title: localized,
+      room: localized.optional(),
       speaker: z.string().optional(),
       company: z.string().optional(),
     }),

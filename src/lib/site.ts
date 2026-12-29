@@ -36,7 +36,12 @@ const siteSchema = z.strictObject({
     slides: z.coerce.date(),
   }),
   organizers: z.array(
-    z.strictObject({ shortName: z.string(), name: z.string(), meetup: z.url().optional() }),
+    z.strictObject({
+      shortName: z.string(),
+      name: z.string(),
+      logo: z.string().regex(/^[\w-]+\.webp$/),
+      meetup: z.url().optional(),
+    }),
   ),
   indexNowKey: z.string().regex(/^[\da-f]{32}$/),
   googleSiteVerification: z.string(),
