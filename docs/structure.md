@@ -4,6 +4,7 @@
 src/
   assets/
     brand/               AWS and Student Builder Groups marks
+    organizers/          logos of the organizing groups
     sponsors/            sponsor logos
   content/
     faq/                 one question per file

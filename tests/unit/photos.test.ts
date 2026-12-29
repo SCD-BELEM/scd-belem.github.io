@@ -2,7 +2,7 @@ import { globSync } from 'node:fs';
 import sharp from 'sharp';
 import { describe, expect, it } from 'vitest';
 
-const photos = globSync('src/{assets/sponsors,content}/**/*.{jpg,jpeg,png,webp}');
+const photos = globSync('src/{assets/organizers,assets/sponsors,content}/**/*.{jpg,jpeg,png,webp}');
 
 describe('photos', () => {
   it('finds the folders it checks', () => {

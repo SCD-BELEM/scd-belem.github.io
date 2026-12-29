@@ -18,7 +18,7 @@
     "metaDescription": "Um dia inteiro de palestras sobre computação em nuvem na Faci Wyden, em Belém, organizado pelos AWS Student Builder Groups da UEPA, do IFPA, da UFPA e da UNAMA.",
     "definition": "O AWS Student Community Day Belém é um dia de palestras sobre computação em nuvem, organizado pelos AWS Student Builder Groups da UEPA, do IFPA, da UFPA e da UNAMA, com apoio da Amazon Web Services.",
     "title": "Um dia inteiro de nuvem em Belém",
-    "lead": "Palestras técnicas, keynote e painel sobre carreira, organizados pelos AWS Student Builder Groups da UEPA, do IFPA, da UFPA e da UNAMA. Aberto a estudantes de qualquer instituição e a profissionais da área.",
+    "lead": "Palestras técnicas, dois keynotes, workshop e painel sobre carreira, organizados pelos AWS Student Builder Groups da UEPA, do IFPA, da UFPA e da UNAMA. Aberto a estudantes de qualquer instituição e a profissionais da área.",
     "buy": "Garantir ingresso",
     "speakCta": "Enviar palestra",
     "logoAlt": "Grade de 25 quadrados coloridos, a marca dos AWS Student Builder Groups",
@@ -39,15 +39,23 @@
     "day": [
       {
         "title": "Palestras técnicas",
-        "text": "Trilha única com palestras de 40 minutos e 10 de perguntas, com demonstrações e casos reais."
+        "text": "No auditório e em 2 salas, com 40 minutos de fala e 10 de perguntas, demonstrações e casos reais."
       },
       {
-        "title": "Keynote e painel",
-        "text": "Abertura com keynote e um painel sobre carreira e comunidade."
+        "title": "Dois keynotes e painel",
+        "text": "Um keynote de manhã, outro à tarde e um painel sobre carreira e comunidade."
+      },
+      {
+        "title": "Workshop",
+        "text": "Atividade prática no laboratório."
       },
       {
         "title": "Acessibilidade",
-        "text": "Estamos organizando intérpretes de Libras e legendas. Precisa de algum recurso? Escreva para a organização."
+        "text": "Intérpretes de Libras o dia todo. Também estamos organizando legendas. Precisa de outro recurso? Escreva para a organização."
+      },
+      {
+        "title": "Coffee break e certificado",
+        "text": "O dia tem coffee break e certificado de participação."
       },
       {
         "title": "Comunidade",
@@ -72,7 +80,7 @@
     "metaTitle": "Programação do AWS Student Community Day Belém",
     "metaDescription": "Horários, palestras e palestrantes do AWS Student Community Day Belém, em 13 de fevereiro de 2027, na Faci Wyden, em Belém.",
     "title": "Programação",
-    "intro": "Trilha única no auditório, das {start} às {end}.",
+    "intro": "Auditório, 2 salas e laboratório, das {start} às {end}.",
     "pending": "A grade sai até {date}, quando termina a avaliação da chamada de palestras.",
     "pendingCall": "Ver a chamada de palestras",
     "time": "{start} às {end}",
@@ -80,6 +88,7 @@
       "checkin": "Check-in",
       "keynote": "Keynote",
       "talk": "Palestra",
+      "workshop": "Workshop",
       "panel": "Painel",
       "break": "Intervalo",
       "closing": "Encerramento"

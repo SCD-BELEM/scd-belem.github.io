@@ -5,6 +5,7 @@
 The [MIT](LICENSE) and [CC BY 4.0](LICENSE-CONTENT) licenses do not apply to:
 
 - **AWS trademarks.** "AWS", the AWS logo and the AWS Student Builder Groups identity (`src/assets/brand/aws.svg`, `weave.svg`, `public/logo.png` and `public/apple-touch-icon.png`) belong to Amazon.com, Inc. or its affiliates.
+- **Organizer logos.** The images in `src/assets/organizers/` combine the AWS Student Builder Groups identity with the marks of each university or institute, which belong to their owners.
 - **Sponsor logos.** The images in `src/assets/sponsors/` belong to each sponsor.
 
 If you adapt this project, replace these files with your own.
